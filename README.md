@@ -1,2 +1,2 @@
 # supabase-todo-app
-A modern Todo application powered by Supabase. Users can securely sign up, log in, manage personal tasks, upload task images, search tasks, and access data protected by Row Level Security (RLS).
+Supabase Todo App is a full-stack task management application built with HTML, CSS, JavaScript, and Supabase. The project demonstrates core Supabase features including Authentication, PostgreSQL Database, Row Level Security (RLS), Storage for image uploads, task categorization, and search functionality. Each user can securely manage their own tasks while maintaining data privacy through RLS policies.
